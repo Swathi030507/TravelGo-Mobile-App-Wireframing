@@ -1,14 +1,14 @@
 TravelGo – Mobile App Wireframing
 
-Project Overview
+📌 Project Overview
 
 TravelGo is a simple mobile travel booking application designed to help users search for destinations, book flights, find hotels, and plan their trips easily.
 
-Objective
+🎯 Objective
 
-The main objective of this project is to understand the basics of UI/UX design, user research, user flows, and low-fidelity wireframing using Figma.
+To understand the basics of UI/UX design, user research, user flows, and low-fidelity wireframing using Figma.
 
-Features
+✨ Features
 
 - User Login and Registration
 - Search Travel Destinations
@@ -20,21 +20,16 @@ Features
 - Booking Confirmation
 - User Profile
 
-Tools Used
+🛠️ Tools Used
 
 - Figma – Wireframe Design
 - GitHub – Project Documentation
 
-Design Process
+🎨 Figma Design Link
 
-1. User Research
-2. User Persona Creation
-3. Problem Identification
-4. User Flow Design
-5. Low-Fidelity Wireframing
-6. Prototype Design
+https://www.figma.com/design/1qw7CIH4lODLmFVAWnhvVH/Untitled?node-id=0-1&t=V1Zs4Rk6SvUOAhwp-1
 
-Wireframe Screens
+📱 Wireframe Screens
 
 1. Splash Screen
 2. Login Screen
@@ -49,18 +44,31 @@ Wireframe Screens
 11. Confirmation Screen
 12. Profile Screen
 
-Expected Outcome
+🔄 Design Process
+
+1. User Research
+2. User Persona Creation
+3. Problem Identification
+4. User Flow Design
+5. Low-Fidelity Wireframing
+6. Prototype Design
+
+🎯 Expected Outcome
 
 To create a simple and user-friendly travel booking application wireframe and understand the basic UX/UI design process.
 
-Conclusion
+📝 Conclusion
 
 TravelGo makes travel planning easier by bringing travel search, flight booking, and hotel booking into one application. This project helped me learn the fundamentals of mobile app wireframing and user experience design.
 
-Project Type
+👩‍🎓 Project Details
 
-Student Project – Mobile App Wireframing
+- Project Name: TravelGo
+- Project Type: Mobile App Wireframing
+- Category: UI/UX Design
+- Design Tool: Figma
+- Project Level: Student Project
 
-Author
+---
 
-Student UX/UI Design Project
+Thank you for visiting my project!
